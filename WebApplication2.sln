@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplicationTestSQL", "WebApplicationTestSQL.csproj", "{ADD1078D-53C8-4A47-9746-A9A225FA4317}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADD1078D-53C8-4A47-9746-A9A225FA4317}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADD1078D-53C8-4A47-9746-A9A225FA4317}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADD1078D-53C8-4A47-9746-A9A225FA4317}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADD1078D-53C8-4A47-9746-A9A225FA4317}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
